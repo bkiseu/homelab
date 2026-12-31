@@ -2,3 +2,6 @@
 # committed copy is terraform.tfstate.enc.json.
 terraform.tfstate
 terraform.tfstate.backup
+
+# ...but the SOPS-encrypted copy is committed (root .gitignore ignores *.tfstate.*).
+!terraform.tfstate.enc.json
