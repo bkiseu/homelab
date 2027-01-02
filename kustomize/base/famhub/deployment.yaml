@@ -45,7 +45,7 @@ spec:
           # Pinned by image digest-equivalent full commit sha, never a
           # floating :latest tag — see famhub/.github/workflows/docker.yml
           # (type=sha,format=long). Bump this line to roll the app forward.
-          image: ghcr.io/bkiseu/famhub:6f920df2605dc826f60b8a238beb35a515053e80
+          image: ghcr.io/bkiseu/famhub:f3af4e73894683451f7f660544ee21588dabdded
           securityContext:
             allowPrivilegeEscalation: false
             capabilities:
